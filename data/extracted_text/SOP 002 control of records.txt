@@ -1,0 +1,174 @@
+1.Purpose:
+The purpose of this procedure is to ensure that records and data
+within Blue Phoenix Technologies Pvt Ltd’s quality management
+system are controlled in such a way that they remain legible,
+readily identifiable and retrievable for at least as long as is required
+by regulatory requirements and Blue Phoenix Technologies Pvt Ltd’s
+business needs.
+2. Scope:
+This procedure covers all records generated within Blue Phoenix
+Technologies Pvt Ltd’s quality management system .
+This is the primary document meeting the applicable regulatory
+requirements for record control as defined in Blue Phoenix
+Technologies Pvt Ltd’s quality system manual BP/QMS/001
+3. References and relationship
+All parts of the quality management system
+BP/SOP 002 Record and data control procedure
+FRM 003 Record destruction form
+4. Document Approval
+Changes in this procedure document and associated forms and
+templates are to be reviewed and approved by Quality head and
+Document controller.
+5. Roles and responsibilities
+Role
+Responsibilities and Authorities
+Quality Manager
+Authorized to make destruction decision for electronic records that
+have reached their retention period and termination
+Those who generate records
+Responsible for ensuring that records are processed and routed
+according to the records section of the relevant procedure , work
+instruction or form
+Responsible for following record practices as defined in the quality
+manual .
+6. Procedure
+Records are maintained so that they remain legible, readily
+identifiable and retrievable .
+6.1 Record completion
+a. Enter events such as actions taken , data , observations etc as
+they occur .
+b. Do not predate or post date the records .
+c. Complete records for your own actions , never use signature ,
+initials or equivalent for another person .
+d. Complete all fields on a form . If not applicable put a line in the
+field , initial and date .
+e. Use black or blue indelible ink to complete forms .
+f. Correct errors by putting one line through such that the original
+data is still legible , write the correction above or to the side of the
+original , initial and date .
+g. When data is transferred from raw data to another document ,
+the data transfer shall always be verified by another person and that
+verification recorded by handwriting “ verified transfer to xxx “,
+initials , date .
+h. Sign or initial in the same format as is recoded in the signature
+register.
+j. Recommended date format is dd-mm-yyyy or written the month
+alphabetically using at least 3 characters e.g Jan or January
+6.2 Record maintenance and destruction
+Soft copies with appropriate file name need to forward to the
+document controller electronically or physically sent to them to
+perform the task.
+File names different from the default may be defined in the
+document that generates the record.
+3. Data maintenance and back up
+4. Minimum record retention requirements
+a. Quality system documents, records and data shall be protected
+from deterioration and loss. This includes preventing records and
+data from being altered at a later date. for example, cells that are
+left intentionally blank in a form shall crossed out, initiated and
+dated. As another example incorrect data shall be identified by
+crossing out the information with one line, initiated and dated. The
+cross out shall not prevent the original mistakes from being legible.
+b. Documentation required in a technical file (TF) or devise master
+file (DMF) will be defined in the technical documentation procedure
+(BP/SOP-001) and an index format is recommended for ease of
+maintenance. Alternatively, the DMF content may be defined in the
+production process control procedure (BP/SOP-012). Contents of a
+design history file shall have defined in the design plan for each
+design project is likely to require different content.
+c. Records related to product design (design history file, DHF) and
+the process (device master file, DMF) affecting all devices of the
+type at a time at least equivalent to the lifetime of the device after
+manufacture of the last product made to that design no less than 1
++ 6 years.
+d. Records relating to the manufacturer or distribution individual
+devices (device history record, DHR) a time at least equivalent to
+the lifetime of that particular batch of medical devices, no less than
+1 + 6 years.
+e. Records that demonstrate the effective operation of the overall
+QMS (system records) minimum retention is defined in the related
+procedure. If the record is related to lifetime of a device e.g training
+or calibration, then the retention period should be related to the
+lifetime of the device. For records applying more broadly, the
+determination of the retention time should also take into account
+device risks and relevant regulatory requirements.
+7. Monitoring and measurement
+Control of records and data are primarily monitored via internal
+audits and trending of audit findings. records are examined and
+tested for irretrievability and adequate completion during every
+internal audit. In addition, when a manager or supervisor reviews
+records prior to filing /archiving the record, if any errors are
+identified (e.g an incomplete form or illegible writing) the error
+should be documented and the person that made the error should
+be asked to correct the error or be notified of the error. Trends of
+errors should be analysed to determine if the form needs to be
+redesigned or if retraining is needed.
+8. Training / Retraining
+Role
+Training Required
+Document controller
+Shall be trained and be competent in all aspects of this procedure .
+All staff responsible for completed records
+Any person required to prepare records shall be trained in those
+parts of the procedure at the time that they first need to apply them
+, by the document controller .
+All staff
+Shall have a general understanding of this procedure and shall
+know the record practice rules in the quality system manual .
+9. Risk Management
+Sr. No
+Risk
+Risk Control measure
+1
+Records are inadequately identified so cannot be retrieved in a
+timely manner
+Record identification and filing rule
+2
+Records are inadequately stored so are lost or damaged
+Secure electronic storage
+3
+Records are inadequately completed providing inadequate
+information or evidence of compliance in the future .
+Records completion rules documented in quality manual .
+4
+Records are not filed securely allowing later tampering or the
+impression that such tampering could occur .
+Scanned as pdf , stored securely .
+5
+Retention period is too short to allow full investigation of product
+complaints .
+Record retention period are based on product life
+6
+Records that should be retained either in error or because
+circumstances have changed are deleted in error .
+Double check and authorization before record deleted .
+10. Records
+Record
+Description
+Storage and retention
+FRM 003 record destruction report
+Annual report indicating records that have been deleted
+Retained indefinitely.
+Revision History
+Rev
+Date
+DCN
+Change
+Author
+01
+20.09.2024
+BP/FRM005/012
+Retention period for documents and record is mentioned
+Tejas Kavale
+Written By
+Checked By
+Approved By
+Name: Mr. Tejas Kavale
+Sign:
+Date: 20.09.2024
+Name: Mr. Anuj Shah
+Sign:
+Date: 20.09.2024
+Name: Mr. Dishant Shah
+Sign:
+Date: 20.09.2024

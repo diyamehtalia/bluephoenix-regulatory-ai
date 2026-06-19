@@ -1,0 +1,224 @@
+1.Purpose:
+The purpose of this procedure is to ensure that personnel
+performing work that may affect product quality or other functions
+essential to the business are competent on the basis of appropriate
+education, training, skills and experience.
+2. Scope:
+This procedure covers staff who undertake activities which may
+have impact on the quality or safety of the products. it covers
+assessment of competency when staff are recruited, training of staff
+according to quality management system documentation and the
+planning and recording of more general training. This is the
+primary document meeting the applicable regulatory requirements
+for competence, awareness and training as defined in Blue Phoenix
+Technologies Pvt Ltd’s quality system manual QSM 001
+3. References and relationship
+All parts of the quality management system
+BP/SOP 001 Document control procedure
+BP/SOP 006 Change control procedure
+BP/SOP 027 Purchasing procedure
+BP/SOP 004 Training and competency
+FRM 002 Training Record
+FRM 026 Training Matrix
+4. Document Approval
+Changes in this procedure document and associated forms and
+templates are to be reviewed and approved by Quality head and
+Training process owner
+5. Roles and responsibilities
+Role
+Responsibilities and Authorities
+Quality Head
+Oversight and encouragement of training overall as well as
+monitoring of the training process .
+Managers
+Managers are responsible for ensuring that each employee has
+documented requirements for competency and training . The
+minimum competency requirements will be documented in a job
+description for each employee and training requirement shall be
+documented in the training matrix (FRM 026) . This should be done
+in collaboration with quality manager and process owner .
+Trainees
+Responsible for reviewing their competency with their managers to
+determine if additional training is required beyond the training
+specified in the training matrix . This training plan should be
+documented shortly after employment with Blue Phoenix
+Technologies Pvt Ltd begins or shortly after an employee starts a
+new position with Blue Phoenix Technologies Pvt Ltd.
+Trainers
+Responsible for training design and delivery
+Quality managers
+Authorized to review and approve all types of job descriptions and
+the training matrix FRM 026
+Document controller
+Maintenance of completed training records .
+6. Procedure
+6.1 Recruitment
+The recruitment process include identifying requirements for
+education, training, skills and experience . These competency
+requirements shall be documented in a job description. There shall
+also be a training matrix ( FRM 026 ) created for the position if one
+does not already exist. when an employee or trainee is assigned to a
+new position the manager shall review competency requirements in
+the job description with the trainee . If there are any gaps beyond
+those covered in the training matrix the manager shall arrange for
+additional training to ensure competency. Any additional training
+planned shall be documented and added to the trainee’s individual
+training file . Training effectiveness is assessed as part of the
+training process before a trainer is qualified as competent and is
+considered during internal audits , management review and CAPA
+investigations .
+6.2 Planning /training
+Requirement for training may arise from
+a. Recruitment of someone new to the organization .
+b. A role change or role extension for an existing employee .
+c. As a result of a routine review further development planned for
+an existing employee in their current role .
+d. Release of a new QMS document or a new version .
+e. Routine refresher training of an aspect of the QMS or similar .
+f. Initiation of a new project requiring new knowledge or skills e.g
+new design project
+g. New or changed external requirements e.g regulation or standard
+.
+h. Specific issues or trends observed in audit findings , CAPA or
+through management review .
+j. As a result of supplier evaluation e.g when a process is outsourced
+and the supplier is expected to comply with Blue Phoenix
+Technologies Pvt Ltd’s QMS
+Training may range in complexity from one short individual
+training session to a mixture of group training sessions as required
+to fulfil the identified requirements shall be identified as part of the
+document change process .
+6.3 Training
+a. The trainee’s manager is responsible for ensuring that all items
+identified in the training matrix ( FRM 026 ) are completed within a
+reasonable time frame . A trained person shall double check any
+work that has an impact upon regulatory requirements . safety and
+performance of devices if the person that performed the work is not
+fully trained and considered competent .
+Training records (FRM 002) shall indicate the date of training and
+training effectiveness check if applicable . Records shall be
+maintained in the individual training records . For group training
+records a copy shall be included in each individual file .
+b. For a new employee the topic should include general induction
+material such as company history , the nature of business , health
+and safety and overall introduction to the quality management
+system also an overview of their function within the system .
+c. When the method of training is self training e.g. reading then the
+trainer nominated is responsible for assessing that the required level
+of competency has been reached . discussions and observations are
+useful assessment methods in this case . Quizzers are recommended
+to document training effectiveness .
+7. Monitoring and measurement
+Monitoring of the training process is the responsibility of the
+training process owner . This may be achieved by systematic
+reviews of training records , spot checks and internal auditing .
+Internal audit should not be conducted by training process owner .
+The training matrix intended to be a tool to systematically monitor
+compliance by comparing the matrix with individual training file .
+8. Training / Retraining
+Role
+Training Required
+Quality manager
+Shall be trained and be competent in all aspects of this procedure .
+Trainers
+Any person required to deliver training shall be trained in those
+parts of the procedure at the time that they first need to apply them
+by the quality manager
+All staff
+Shall have a general understanding of this procedure and
+understand their own role in ensuring their own competency .
+9. Risk Management
+Sr. No
+Risk
+Risk Control measure
+1
+Staff do not have necessary education , qualification or experience
+to perform their job compromising quality
+Assessment as part of recruitment process and routinely with plans
+developed to address gaps .
+2
+Staff or contractors do not understand how their activities relate to
+the rest of
+the quality management system or how they may impact on product
+quality or safety .
+Inter relationship included in all training design BP/SOP 008
+purchasing procedure include
+assessment of training needs for supplier and planning to address
+that as required .
+3
+Staff or contractor are not trained in the parts of the quality
+management system which they must follow compromising the
+effectiveness of QMS .
+Assessment of training needs include both in the processes for new
+employees procedure BP/SOP 001 and BP/SOP 006
+4
+Training is delivered but is not effective compromising the
+effectiveness of QMS
+Training effectiveness is assessed with each training session and is
+also considered during internal audits , management review and
+CAPA investigations.
+5
+Staff are assigned to tasks for which they have not been trained or
+assessed as competent
+Training records are maintained in such a way that managers are
+readily able to assess competency .
+6
+Compliance with external regulatory requirements related to
+training and competency cannot be demonstrated with objective
+evidence .
+Records of training and assessment of effectiveness are maintained .
+10. Records
+Record
+Description
+Storage and retention
+FRM 026 Training matrix
+Table listing controlled documents and training material. The
+matrix may indicate which documents and training are required for
+all functional roles in Blue Phoenix Technologies Pvt Ltd’s or there
+may be a separate matrix for each department.
+Maintained as a controlled document in the QMS. If there are
+multiple training matrices the different matrices shall be identified
+and controlled.
+Individual Training file
+Training records for each employee labelled by name.
+Maintained in the default records are with sub folders. Must meet
+the minimum record retention requirements for records as defined
+in BP/SOP 002.
+FRM 002 Training Record
+Record of training for a group of people or an individual often
+associated with the release of a version of a document or group of
+related QMS documents but also used for other purposes.
+Supporting material e.g the course outline for external training may
+be attached to the form as part of the record or competency
+assessment records specific to the training e.g. Quiz results
+Filename “FRM 002 <main .doc code <ver> yymmdd >
+e.g FRM 002 BP/SOP 002 A 21 05 27 for training of rev A of BP/
+SOP 002. one copy in the default record storage area need to save
+in soft version
+Job description
+Prepared in preparation for recruitment lists the tasks to be
+performed and the requirements for
+education , training skills and experience for the role . May be
+unique to each employee or may be generic to a job function as
+determined by the manager for the job function . If generic job
+description should be assigned a document control number
+Maintained in the individual trainee file and
+as part of the QMS if the job description is generic .
+Revision History
+Rev
+Date
+DCN
+Change
+Author
+Written By
+Checked By
+Approved By
+Name: Mr. Tejas Kavale
+Sign:
+Date:
+Name: Mr. Anuj Shah
+Sign:
+Date:
+Name: Mr. Dishant Shah
+Sign:
+Date:

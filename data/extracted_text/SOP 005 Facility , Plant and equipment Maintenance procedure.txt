@@ -1,0 +1,107 @@
+1.Purpose:
+The purpose of this procedure is to establish requirements for Blue
+Phoenix Technologies Pvt Ltd.’s infrastructure and ensure its
+maintenance.
+2. Scope:
+This procedure covers building, workspace, associated utilities,
+process equipment and supporting services. This is a primary
+document meeting the applicable regulatory requirements for
+infrastructure as defined in the Quality system manual QMS 001
+3. References and relationship
+ISO 13485:2016
+21 CFR 820.100
+LST 006 Equipment register
+4.Document Approval
+Changes in this procedure document and associated forms and
+templates are to be reviewed and approved by Quality head and
+Maintenance head
+5. Roles and responsibilities
+Role
+Responsibilities and Authorities
+Quality Management
+Primary responsibility for training and authorizing this procedure.
+Maintenance /Admin
+Responsible for implementing this procedure and ensuring facility is
+well maintained and equipment are functioning properly
+6. Procedure
+6.1 Annual/Quaterly preventive maintenance schedule shall be
+prepared for facility and equipment /instruments.
+6.2 If the exiting schedule is to be revised due to any change /
+modification in the equipment then maintenance department shall
+raise a change control request as per change control procedure BP/
+SOP 006
+6.3 If any addition of new equipment addendum preventive
+maintenance schedule should be prepared by maintenance
+department.
+6.4 In the revised schedule effective date and revision number shall
+be incorporated
+6.5 Manager maintenance shall allot the maintenance job to
+technician as per approved yearly planner.
+6.6 The technician will carry out the preventive maintenance job
+under supervision of senior person. as per the work instruction.
+External party person can also be called as per the requirement.
+6.7 After completion of preventive maintenance work technical will
+take a trial run and will fill the record.
+6.8 Preventive maintenance shall be carried out as per the planner
+with a grace period as given below.
+a. Monthly preventive maintenance ± 7 days
+b . Quarterly preventive maintenance ± 10 days
+c. Yearly preventive maintenance ± 30 days.
+In case the preventive maintenance activity gets postponed the next
+preventive maintenance activity shall be done as per available
+equipment with in the grace period.
+6.9 If any important or critical /major part /spare is replaced the
+details shall be recorded in the equipment history card.
+6.10 after completion of preventive maintenance, the status label
+shall be updated on the equipment as necessary.
+6.11 Critical equipment can be covered under annual maintenance
+contract to OEM/ subject matter expert.
+7. Training / Retraining
+Role
+Training Required
+Maintenance Manager/Product incharge
+Shall be trained and be competent in all aspects of this procedure.
+Technician
+Shall be trained and be competent in all aspects of this procedure
+8. Risk Management
+Sr. No
+Risk
+Risk Control measure
+1
+Preventive maintenance is not carried out as per annual planner
+Review the annual maintenance planner at periodic intervals.
+2
+The observations are not recorded after the preventive maintenance
+is completed.
+Review the maintenance records on monthly basis
+9. Records
+Record
+Description
+Storage and retention
+Equipment file
+A file for an item of equipment, plant or infrastructure. Contains a
+copy of the requisition, maintenance and calibration records,
+manuals and other related documents.
+Set of folders by equipment number, under the equipment folder in
+default record location. Retained according to record retention
+requirements and the trigger for starting period is obsolescence of
+equipment
+Equipment Register LST 006
+Sequential list of equipment number assignments requiring
+maintenance records
+Log maintained by quality manager retained indefinitely.
+10. Revision History
+Rev
+Date
+DCN
+Change
+Author
+Written By
+Checked By
+Approved By
+Name: Mr. Tejas Kavale
+Sign:
+Name: Mr. Anuj Shah
+Sign:
+Name: Mr. Dishant Shah
+Sign:

@@ -1,0 +1,217 @@
+1.Purpose :
+The purpose of this procedure is to define Blue Phoenix
+Technologies Pvt Ltd’s requirement for reviewing the organization’s
+quality management system at documented planned intervals to
+ensure its continuing suitability, adequacy and effectiveness .
+The review also includes assessing opportunities for improvement
+and the need for changes to the quality management system,
+including the quality policy and quality objectives .
+2. Scope :
+This procedure is the primary document meeting the applicable
+regulatory requirements for conducting management review as
+defined in Blue Phoenix Technologies Pvt Ltd’s quality system
+manual QSM 001
+3. References and relationship
+ISO 13485 : 2016 clause 5.6 Management review ,5.3 Quality
+policy
+21 CFR 820.20 Management responsibility ,c ) management review
+BP/SOP 003 Management review procedure
+BP/SOP 008 Design Control
+BP/SOP 011 supplier quality management procedure
+BP/SOP 018 customer feedback and complaint handling procedure
+BP/SOP 019 Labeling
+BP/SOP 021 Quality auditing procedure
+BP/SOP 024 CAPA
+4. Document Approval
+Changes in this procedure document and associated forms and
+templates are to be reviewed and approved by Quality head/
+management representative, Executive management / back up
+management representative
+5. Roles and responsibilities
+Role
+Responsibilities and Authorities
+Quality head /management representative
+Primary responsibility for maintaining this process and ensuring
+that management review meetings are scheduled, conducted and
+the minutes are recorded .
+Deputy management representative
+When the management representative is not available but a
+management review needs to be conducted, the deputy MR shall
+assume the responsibilities of the MR. At least one person must be
+identified as deputy MR and that person shall be a member of
+executive management.
+Top Management
+The management responsible for attending management review
+meetings as identified in Blue Phoenix Technologies Pvt Ltd’s
+organization chart (FRM 022) These managers are responsible for
+participating in management reviews including the preparation of
+inputs to the management review and completion of action items
+resulting from management reviews . The organization chart should
+also identify the following personnel Management representative
+Deputy Management representative.
+6. procedure
+6.1 Management review meetings shall be scheduled at least once a
+year. The date of next management review shall be set during the
+previous management review. The date shall be documented in the
+meeting minutes as an output.
+6.2 All top management is expected to participate in the
+management review however absence is allowed for illness and
+vacations with the exception of the management representative and
+the director of Blue Phoenix Technologies Pvt Ltd . If the
+management representative is not present the deputy management
+representative must be present . If one director is not present the
+other director must be present .
+6.3 The following inputs are required to the management review
+meeting for discussion .
+a. Role call of attendees
+b. Suitability of quality policy
+c. Status of the quality objectives
+d. customer feedback
+e. Complaint handling
+f. Reporting to regulatory authorities
+g. Results of audits : 1 st party , 2 nd party , 3 rd party and
+Regulatory inspections .
+h. Monitoring and measurement processes
+I Monitoring and measurement of product
+J Corrective action
+K Preventive action
+L Follow up actions from previous management reviews
+M Changes that could affect the QMS
+N Recommendations for improvement
+O Applicable new or revised regulatory requirements
+P Supplier quality performance
+Q Risk management process effectiveness
+R Overall quality system effectiveness
+6.4 The management representative shall assign responsibility for
+completing each slide of the presentation as an action item in the
+previous management review . These assignments shall be
+documented in the meeting minutes . Each input slide shall be
+provided to the management representative at least 10 calendar
+days prior to the planned review date, and the management
+representative shall combine the slides in to a draft presentation
+and electronically deliver the draft presentation to top management
+at least 7 calendar days prior to the planned review date . Any
+necessary corrections to slide should be communicated to the MR as
+soon as possible so that corrections can be communicated to top
+management prior to planned review date .
+6.5 During the management review , top management shall review
+the quality policy to ensure it
+a. is appropriate to Blue Phoenix Technologies Pvt Ltd’s purpose
+b. includes a commitment to comply with requirements and to
+maintain the effectiveness of the quality management system
+c. providing a framework for establishing and reviewing quality
+objectives
+d. Is communicated and understood within the organization and
+f. is reviewed for continuing suitability during at least one
+management review meeting each year .
+6.6 During the management review meeting , the MR is assigned
+the role of scribe to record the dates and results of the discussions .
+Notes shall be recorded in the notes section of the slides , while
+another electronic version of the presentation is displayed for
+attendance to view . Remote attendees should make every effort to
+provide feedback to the MR prior to the meeting to facilitate their
+remote participation . Attendance of top management shall be
+recorded by MR including remote attendance . Each member of top
+management shall present the slides they prepared unless they are
+not able to participate .
+6.7 Top management shall ensure that quality objectives , including
+those needed to meet requirements for product , are established for
+all functions ( i.e departments ) and all levels within the
+organization . The quality objectives shall be measurable and
+consistent with the quality policy . The status of quality objectives
+shall be reviewed during management reviews and when one
+objective is met , top management shall determine if the objective
+shall be maintained or if a new objective shall be set .
+6.8 The risk management process should be reviewed by top
+management for effectiveness during reviews , but it is allowed to
+schedule the review of the risk management process at another time
+. The risk management review should include a review of risk
+management plans during design projects and as part of post
+market data collection . compliance with risk management plans
+should be reviewed and any corrective actions taken to improve risk
+controls and or update a risk analysis should be reviewed as a
+possible opportunity to improve the risk management process or the
+risk management training of a personnel .
+6.9 The following items shall be documented as outputs from
+Management review meetings in the meeting minutes :
+a. actual attendance of top management
+b. Improvement needed to maintain QMS adequacy and
+effectiveness of the policy management system and its processes
+including any changes to the quality policy required.
+c. Improvement of product related to customer requirement
+d. Changes needed to respond to applicable new or revised
+regulatory requirements. A quality plan should be established for
+each new or revised requirement .
+e. Resource needs such as training , equipment and personnel
+f . Additional action items identified during the review including
+any new quality objectives and any corrective actions recommended
+for initiation .
+g. Planned date of the next scheduled management review meeting
+and the rationale for the interval between reviews .
+h. Assignments to top management for preparing the management
+review meeting inputs for the next meeting
+Improvement required to maintain the effectiveness of the quality
+system may include changes to the following
+The monitoring and measurement of processes and
+The auditing schedule
+7. Monitoring and Measurement
+Top management should consider scheduling an audit of the
+management review process approximately 6 months after 3 rd
+party certification audits . Therefore there will be time to
+implement any corrective actions and verify effectiveness prior to
+next 3 rd party certification audit .
+The following variable are recommended for monitoring and
+measurement for the management review process and should be
+maintained over time .
+Number of management review conducted in one year ( quality
+objectives is 2/ year to ensure that trend data is acted upon in
+timely manner )
+Management review participation ( quality objective is > 75% of
+invited attendees )
+Management review is completed on time .
+8. Training / Retraining
+Role
+Training Required
+Quality head / Management representative
+Shall be trained and be competent in all aspects of this procedure
+Deputy Management Representative
+Shall be trained and be competent in all aspects of this procedure .
+Top Management
+Shall be trained on all aspects of the procedure with the exception
+of the management representative responsibilities .
+09.Risk Management
+Sr. No
+Risk
+Risk Control measure
+1
+Reviews are not conducted frequently enough
+The number of Management reviews per year is set as a quality
+objective for top management and the date of the next review is an
+output of the previous meeting .
+2
+A required input or output of the meeting is accidently skipped
+Top management uses a controlled template for the presentation
+that include a cross reference to the requirements of the procedure
+and applicable standards.
+10. Records
+Record
+Description
+Storage and retention
+Management review meeting minutes using template FRM 023
+Records of meeting minutes from each management review.
+Should be maintained for a minimum of 1 + 6 years .
+Revision History
+Rev
+Date
+DCN
+Change
+Author
+Written By
+Checked By
+Approved By
+Name:
+Sign
+Name:
+Sign
+Name:
+Sign

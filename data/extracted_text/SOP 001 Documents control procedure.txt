@@ -1,0 +1,275 @@
+1.Purpose:
+The purpose of this procedure is to ensure that documents within
+Blue Phoenix Technologies Pvt Ltd’s quality management system
+are appropriately reviewed, approved and released and that
+documents are accessible to those who need to use them.
+2. Scope:
+This procedure covers all documents that form part of Blue Phoenix
+Technologies Pvt Ltd ‘s quality management system.
+This procedure also applies to all marketing communication
+documents. This includes brochures, website content, flyers etc.
+Records are a particular type of document excluded from this
+procedure but covered in SOP002 record and data control
+procedure.
+Customer related documents that feed into the quality management
+system are a particular type of external documents which is
+addresses in BP/SOP007 Customer related process procedures
+This is the preliminary document meeting the applicable regulatory
+requirements for document control as defined in Blue Phoenix
+Technologies Pvt Ltd’s Quality System Manual QSM 001
+3. References and relationship
+BP/SOP001 Document Control procedure
+BP/SOP004 Training Procedure
+BP/SOP006 Change control procedure
+MDL 001 Master Document List
+FRM 001 Document Change form
+LTS 002 DCN list
+4. Document Approval
+Changes in this procedure document and associated forms and
+templates are to be reviewed and approved by Quality head.
+5. Roles and responsibilities
+Role
+Responsibilities and Authorities
+Author
+Responsible for consulting as appropriate, writing the document,
+guiding the document through review and approval stages before
+passing it to document controller.
+Responsible for any necessary training of staff as part of the release
+of the document unless, otherwise specified in training / retraining.
+Document Controller
+Responsible for the overall control of documents according to this
+procedure including numbering, release, storage, obsolescence and
+destruction.
+Process Owner
+Authorised to approve document related to that process.
+Responsible for ensuring in depth review performed by
+knowledgeable personnel including cross functional review where
+appropriate.
+Quality Manager
+Authorised to approve the document responsible for ensuring that
+QMS documents maintain the integrity of the QMS and that product
+related documents ensure the safety and effectiveness of devices
+Document user
+Responsible for ensuring that they are using the current version of a
+document
+6. Procedure
+The structure of documentation and any variation in filenames are
+defined in BP/SOP002 documentation Structure. The structure of
+the file name is generally code number revision
+Any changes is made to revisions will be described within the
+summary of change
+6.1 Document preparation and approval
+a. Several documents may be circulated as a group with one DCN if
+they are related
+b. The draft document should be reviewed by the approver’s who
+should ensure that it is reviewed in depth by knowledgeable people
+for adequacy.
+Document updates and changes shall be reviewed and approved
+either by the original approving function or another designated
+function which has access to pertinent background information
+upon which to base its decisions.
+c. The DCN may be circulated for approval as a scanned copy of a
+signed document ensuring that it remains legible and identifiable. It
+is acceptable to have separate copies of one DCN being different
+signatures in this instance they are scanned as one document.
+d. All Marketing communications documents shall be controlled
+documents. The documents shall be reviewed and approved by the
+quality manager or qualified person to ensure that the claims in the
+marketing communications documents are allowed under the
+current 510k clearances and FDA regulations. If a change is made to
+an existing marketing communications document, the revision
+should be added to the document to facilitate identification of
+revision.
+6.2 Document training and release
+a. For documents such as procedures and work instructions it is
+required that personnel are trained prior to the document being
+released and effective. Those document includes a section
+describing the training required. When related forms and templates
+are revised without changing the procedure, then the training
+should follow the intent of the training section of the procedure.
+b. Training is considered sufficiently complete when all affected
+available staff are trained .Unavailable staff shall be trained as soon
+as possible . This shall be monitored by training coordinator (Refer
+BP/SOP004 Trainings and competency procedure)
+c. For documents used in their native format a copy in the native
+format is placed in the current folder. For all documents in the
+current folder filename are without the revision e.g BP/SOP001 .
+and must be exactly the same between revisions allowing continuity
+and shortcuts and hyperlink between revisions .
+d. Every person working for Blue Phoenix Technologies Pvt Ltd
+shall have access to the document that they are required to use in a
+way that is appropriate for their role. If it is necessary to have
+proper copies then these shall be issued and recorded on the DCN.
+Any proper copies of instructions that are openly displayed e.g in
+assembly areas shall be controlled using this procedure and shall
+not be further marked up in any way.
+When possible and practical electronic versions of the document
+may be made available. Soft versions need to be store in Main PC as
+well as hard disk or pen drive to prevent document loss and
+deterioration.
+e. Latest versions of the document shall be made available at their
+point of use and obsolete revisions shall be moved in order to
+prevent their use.
+7.0 Document Obsolescence
+All documents being made obsolete should be initiated as document
+change with DCN . All previous versions are removed as always but
+one copy of the latest version must be archived as a quality system
+record and maintained for at least the lifetime of the device but not
+less than the retention period of any resulting records as outlined
+within SOP002 Record and data control procedure.
+Any maintained obsolete documents shall be marked obsolete in
+accordance with risk management section of this procedure in order
+to prevent its unintended use.
+8.0 External Documents
+External documents such as standards and regulations are
+controlled and indexed under the category EXT since it is
+sometimes necessary to have access to more than one revision of a
+standard during transition periods . EXT documents are not revision
+controlled. If more than one revision is identified in the external
+documents list , the applicable revisions shall be clearly identified
+in the quality system manual QMS 001 and referred by both the
+document description and the EXT xxx number that has been
+assigned by Blue Phoenix Technologies Pvt Ltd . External
+documents that are critical to a specific procedure such as ISO
+14971 for further risk management procedure shall be identified in
+the scope section of the procedure in addition to the quality system
+manual QMS 001
+9.0 Monitoring and Measurement
+Procedures are to be reviewed at least every year. This shall be
+tracked by master document list by entering a date a year from the
+date of release in the column review by. External documents shall
+be reviewed for changes prior to each management review. If a new
+or updated external document shall be an input to the management
+review and top management shall initiate a quality plan for
+implementation of the new or revised document.
+10. Impact Assessment
+Methodology
+Step 1: Describe the Proposed Change
+Clearly define what is changing and why the change is needed.
+Step 2: Identify Impact Areas
+Review all potentially affected functions:
+Design, Production, Quality Control, Validation, Purchasing,
+Regulatory, Warehouse, etc.
+Step 3: Assess the Risk
+Perform a Risk Assessment (as per ISO 14971) to identify any new
+or residual risks.
+Step 4: Evaluate Compliance
+Verify if the change affects:
+• Product certification
+• Device registration/technical file
+• Quality system procedures
+• Validation or calibration status
+Step 5: Determine Required Actions
+List necessary actions such as revalidation, document revision, or
+training.
+Step 6: Review and Approval
+Submit the impact assessment to QA/RA for review. Approval is
+required before implementing the change.
+Roles and Responsibilities
+Role
+Responsibility
+Initiator
+Completes change proposal and initiates impact assessment.
+Department Head
+Reviews departmental impact and required actions.
+Quality Assurance
+Ensures comprehensive assessment, verifies compliance.
+Regulatory Affairs
+Confirms if regulatory submissions are affected.
+Management Representative
+Approves final implementation of the change.
+10.0 Training / Retraining
+Role
+Training Required
+Document controller
+Shall be trained and be competent in all aspects of this procedure.
+Authors
+Any person required to initiate or revise a document shall be
+trained in those parts of the procedure at the time that they first
+need to apply them by document controller .
+All staff
+Shall have a general understanding of this procedure and shall be
+able to locate the documents which they require in order to carry
+out their work .
+11. Risk Management
+Sr. No
+Risk
+Risk Control measure
+1
+Document cannot be located by user
+All documents available electronically in central location with
+standard naming format
+2
+Revision of documents used is not current
+Only current revisions are accessible to users . Main control
+mechanism is central folder for central revisions . suspended
+controlled paper revisions are removed . If obsolete documents are
+maintained they shall be marked as “ Obsolete “
+3
+Wrong revision of document in current area
+Double check of file revision by document controller
+4
+Document in use is not approved
+Uncontrolled documents are not permitted in testing or assembly
+areas
+5
+Released documents contains errors
+Policy of review by knowledgeable personnel and cross functional
+review where appropriate
+6
+Procedure is no longer well aligned within QMS
+Monitoring and measurement of time elapsed since last revision .
+Quality objective is to review and update at least once every year .
+7
+Document changes cannot be traced between QMS systems
+Traceability is maintained by referring to the DCN number on
+documents covered by it and in those areas that refer forward to the
+document change e.g audit finding non conformity report CAPA
+report . The DCN refers backwards to the source of the change .
+8
+Document is illegible and /or not readily identifiable
+All documents are available electronically in a central location with
+a standard naming format .
+12. Records
+Record
+Description
+Storage and retention
+Document change notice form FRM 001
+Record of document initiation or change , review , approval and
+release
+Stored as scanned PDF in standard location retained indefinitely .
+Documents
+The document which are controlled under this procedure . current
+documents are read accessible by user . All documents are read
+write accessible by the document controller .
+Maintained as electronic file only . quality documents are archived
+permanently unless defined otherwise within NNV 01
+Documentation structure
+LTS 001 Document master File
+A spread sheet maintained by the document controller with other
+staff having read access contains listing of current revisions of all
+related documents
+Maintained in Quality admin area permanently.
+LTS 002 DCN list
+Spread sheet used to list DCN and to issue DCN No.
+Maintained in QA admin area permanently
+13. Revision History
+Rev
+Date
+DCN
+Change
+Author
+1
+11.10.2025
+BP/FRM005/016
+Impact Assessment is added
+Mr. Tejas Kavale
+Written By
+Checked By
+Approved By
+Name: Mr. Tejas Kavale
+Sign:
+Name: Mr. Anuj Shah
+Sign:
+Name: Mr. Dishant Shah
+Sign:
