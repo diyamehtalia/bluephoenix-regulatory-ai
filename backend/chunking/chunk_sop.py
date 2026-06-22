@@ -2,26 +2,29 @@ import os
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
 
-# Absolute paths based on your clean directory setup
-EXTRACTED_FOLDER = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai\data\extracted_text"
+# =====================================================================
+# ENVIRONMENT & WORKSPACE CONFIGURATION
+# =====================================================================
+ROOT_PATH = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai"
+EXTRACTED_FOLDER = os.path.join(ROOT_PATH, "data", "extracted_text")
 
-def chunk_all_sops():
+def chunk_all_documents():
+    """
+    Splits any unformatted corporate text asset into optimized 
+    overlapping chunks tracking explicit file identifiers.
+    """
     if not os.path.exists(EXTRACTED_FOLDER):
-        print(f"⚠️ Directory not found: {EXTRACTED_FOLDER}")
-        return
+        return []
 
-    # Smart compliance separators: respects structural boundaries first
+    # Dynamic structural separator breakdown rules
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=500,       # Optimized size for granular regulatory mapping
-        chunk_overlap=100,     # Preserves context between connected clauses
-        separators=["\nPurpose:\n", "\nScope:\n", "\nProcedure:\n", "\n\n", "\n", " "]
+        chunk_size=600,       
+        chunk_overlap=120,     
+        separators=["\n\n", "\n", ". ", " ", ""]
     )
 
     all_chunked_docs = []
     text_files = [f for f in os.listdir(EXTRACTED_FOLDER) if f.endswith(".txt")]
-
-    print(f"Parsing {len(text_files)} extracted files found in directory...")
-    print("-" * 50)
 
     for file_name in text_files:
         file_path = os.path.join(EXTRACTED_FOLDER, file_name)
@@ -29,27 +32,28 @@ def chunk_all_sops():
         with open(file_path, "r", encoding="utf-8") as f:
             text = f.read()
 
-        # Generate structural text splits
         chunks = splitter.split_text(text)
         
-        # Convert raw text strings into LangChain Document objects with Audit Metadata
+        # Infer dynamic categorizations directly from filename string structures
+        base_name = os.path.splitext(file_name)[0]
+        name_parts = base_name.replace("-", " ").replace("_", " ").split()
+        doc_type = name_parts[0].upper() if len(name_parts) > 0 else "GENERIC"
+
         for index, chunk_text in enumerate(chunks):
             doc = Document(
                 page_content=chunk_text,
                 metadata={
-                    "source": file_name,
-                    "chunk_id": index,
-                    "sop_id": file_name.split()[1] if len(file_name.split()) > 1 else "UNK", 
+                    "file_name": file_name,          
+                    "chunk_id": index,               
+                    "doc_type": doc_type,            
+                    "doc_identifier": base_name,     
                     "organization": "Blue Phoenix Technologies Pvt Ltd"
                 }
             )
             all_chunked_docs.append(doc)
             
-        print(f"🧩 {file_name} -> Split into {len(chunks)} metadata-tagged chunks.")
-
-    print("-" * 50)
-    print(f"{len(all_chunked_docs)} total document chunks ready for embedding.")
     return all_chunked_docs
 
 if __name__ == "__main__":
-    processed_documents = chunk_all_sops()
+    docs = chunk_all_documents()
+    print(f"Processed {len(docs)} document chunks successfully.")
