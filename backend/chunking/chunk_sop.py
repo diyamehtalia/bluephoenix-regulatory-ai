@@ -5,7 +5,7 @@ from langchain_core.documents import Document
 # =====================================================================
 # ENVIRONMENT & WORKSPACE CONFIGURATION
 # =====================================================================
-ROOT_PATH = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai"
+ROOT_PATH = r"C:\Users\jalpa\OneDrive\Desktop\bluephoenix-regulatory-ai"
 EXTRACTED_FOLDER = os.path.join(ROOT_PATH, "data", "extracted_text")
 
 def chunk_all_documents():

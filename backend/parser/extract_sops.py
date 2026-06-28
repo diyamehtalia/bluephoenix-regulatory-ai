@@ -4,7 +4,7 @@ import fitz  # PyMuPDF
 # =====================================================================
 # ENVIRONMENT & WORKSPACE CONFIGURATION
 # =====================================================================
-ROOT_PATH = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai"
+ROOT_PATH = r"C:\Users\jalpa\OneDrive\Desktop\bluephoenix-regulatory-ai"
 SOP_FOLDER = os.path.join(ROOT_PATH, "data", "sops")
 OUTPUT_FOLDER = os.path.join(ROOT_PATH, "data", "extracted_text")
 
@@ -21,8 +21,7 @@ def extract_raw_text():
     
     for file in source_files:
         doc = fitz.open(os.path.join(SOP_FOLDER, file))
-        text = ""
-       
+        text = ""  
         for page in doc:
             text += page.get_text()
 

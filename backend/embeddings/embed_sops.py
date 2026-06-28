@@ -4,7 +4,7 @@ import sys
 # =====================================================================
 # ENVIRONMENT & WORKSPACE CONFIGURATION
 # =====================================================================
-ROOT_PATH = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai"
+ROOT_PATH = r"C:\Users\jalpa\OneDrive\Desktop\bluephoenix-regulatory-ai"
 BACKEND_PATH = os.path.join(ROOT_PATH, "backend")
 
 for path in [ROOT_PATH, BACKEND_PATH]:

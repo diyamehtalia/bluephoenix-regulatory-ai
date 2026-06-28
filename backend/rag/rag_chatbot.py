@@ -5,7 +5,7 @@ import sys
 # 1. ENVIRONMENT & WORKSPACE CONFIGURATION
 # =====================================================================
 
-ROOT_PATH = r"C:\Users\HP\Documents\bluephoenix-regulatory-ai"
+ROOT_PATH = r"C:\Users\jalpa\OneDrive\Desktop\bluephoenix-regulatory-ai"
 BACKEND_PATH = os.path.join(ROOT_PATH, "backend")
 
 for path in [ROOT_PATH, BACKEND_PATH]:
@@ -91,7 +91,10 @@ def initialize_rag_system():
         encode_kwargs={'normalize_embeddings': True}
     )
     db = FAISS.load_local(DB_FAISS_PATH, embeddings, allow_dangerous_deserialization=True)
-    local_llm = ChatOllama(model="llama3:8b", temperature=0.0)
+    local_llm = ChatOllama(
+    model="phi3:mini",
+    temperature=0.0
+)
     
     # Initialize the customized hybrid retriever frame wrapper
     hybrid_retriever = HybridRetriever(db)

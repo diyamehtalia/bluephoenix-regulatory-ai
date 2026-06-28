@@ -1,6 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
 __pycache__/
 *.pyc
-venv/
-.venv/
+
+# VS Code
+.vscode/
+
+# Environment Variables
 .env
-*.db
+
+# FAISS index
+data/faiss_index/
+
+# Extracted text
+data/extracted_text/
+
+# Generated training documents
+data/generated_training_docs/
+
+# Training records
+data/training_records/
+
+# Logs
+*.log
